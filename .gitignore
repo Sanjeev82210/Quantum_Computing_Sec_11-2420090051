@@ -5,3 +5,8 @@ __pycache__/
 .venv/ > .gitignore
 echo .ipynb_checkpoints/
 __pycache__/
+.venv/ > .gitignore
+echo .ipynb_checkpoints/
+__pycache__/
+*.pyc
+1st_Program.py
