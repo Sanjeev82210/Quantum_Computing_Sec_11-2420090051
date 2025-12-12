@@ -1,0 +1,4 @@
+.venv/ > .gitignore
+echo .ipynb_checkpoints/
+__pycache__/
+*.pyc
